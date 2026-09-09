@@ -116,8 +116,3 @@ Machine Learning solution developed during my internship at ICOSNET to predict t
 
 ---
 
-<h3 align="left">📊 GitHub Stats</h3>
-
-<p>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=MarouaMeb&show_icons=true&locale=en" alt="MarouaMeb" />
-</p>
