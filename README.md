@@ -109,12 +109,11 @@ Machine Learning solution developed during my internship at ICOSNET to predict t
 <h3 align="left">📫 Connect with me</h3>
 
 <p align="left">
-<a href="mailto:marouameb24@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="email"/>
-</a>
+
 <a href="https://www.linkedin.com/in/maroua-mebarek-3325a0310/" target="_blank">
 <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" alt="linkedin" height="30" width="40"/>
 </a>
+📧 Email: <a href="mailto:marouameb24@gmail.com">marouameb24@gmail.com</a>
 </p>
 
 ---
